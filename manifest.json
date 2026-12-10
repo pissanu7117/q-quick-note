@@ -1,0 +1,1 @@
+{"name": "Q Quick Note", "short_name": "Q Note", "start_url": "./index.html", "display": "standalone", "background_color": "#f8f5ff", "theme_color": "#7543c5", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
